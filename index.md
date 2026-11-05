@@ -103,7 +103,14 @@ The following public datasets are used:
 
 # License
 
-The model weights are licensed under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Anyone who distributes the model weights should include a copy of the license, a notice informing that the models are provided by the **OpenVPI Community** (or **DiffSinger Community**), and a link referring [this page](https://openvpi.github.io/vocoders/) (or a complete contribution list).
+The model weights are licensed under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Anyone who distributes the model weights should include a copy of the license, a notice informing that the models are provided by **OpenVPI** (or **DiffSinger Community**), and a link referring [this page](https://openvpi.github.io/vocoders/) (or a complete contribution list).
+
+- Redistribution and integration into applications are permitted under the terms of this license
+- If you want to ship this vocoder with commercial products, or automatically download it from commercial products, do the following **before your users purchase or subscribe**:
+  - Let your users know that this vocoder is a non-commercial component distributed under CC BY-NC-SA 4.0
+  - Provide a link to the download page of this vocoder or its fine-tuned version
+  - Add proper attributions to OpenVPI or DiffSinger Community
+- Synthesizing or producing commercial work with this vocoder is not constrained by the license
 
 # Special Statements
 
@@ -111,10 +118,10 @@ We regret to publish a verified Registry of Hostile Conduct (shown as below). Th
 
 We solemnly declare:
 
-1. Strongly recommend all users review this registry before downloading and using this vocoder
+1. We strongly recommend all users review this registry before downloading and using this vocoder
 2. No technical or legal restrictions are currently imposed on listed parties, as the vocoder is
    still licensed under CC BY-NC-SA 4.0
-3. Reserve the right to apply further restrictions in case of persistent malicious acts
+3. We reserve the right to apply further restrictions in case of persistent malicious acts
 
 ## Registry of Hostile Conduct
 
